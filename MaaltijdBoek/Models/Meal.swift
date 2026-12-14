@@ -1,11 +1,9 @@
 import Foundation
 
-/// Antwoord van TheMealDB: `meals` is `null` als er niets gevonden is.
-struct MealResponse: Codable, Sendable {
+class MealResponse: Codable, Sendable {
     let meals: [Meal]?
 }
 
-/// Een gerecht zoals het van de webservice komt.
 struct Meal: Codable, Identifiable, Hashable, Sendable {
     let idMeal: String
     let strMeal: String

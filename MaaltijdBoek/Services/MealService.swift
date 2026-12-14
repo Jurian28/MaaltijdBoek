@@ -12,8 +12,8 @@ enum MealServiceError: LocalizedError {
     }
 }
 
-/// Haalt gerechten op bij TheMealDB (asynchroon, buiten de main thread).
-struct MealService: Sendable {
+
+class MealService: Sendable {
     func zoek(_ zoekterm: String) async throws -> [Meal] {
         var components = URLComponents(string: "https://www.themealdb.com/api/json/v1/1/search.php")
         components?.queryItems = [URLQueryItem(name: "s", value: zoekterm)]

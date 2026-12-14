@@ -1,9 +1,8 @@
 import Foundation
 import SwiftData
 
-/// Lokaal opgeslagen favoriet met eigen notitie en beoordeling (SwiftData).
 @Model
-final class Favoriet {
+class Favoriet {
     @Attribute(.unique) var mealId: String
     var naam: String
     var thumbnail: String?
@@ -11,7 +10,7 @@ final class Favoriet {
     var regio: String?
     var instructies: String?
     var notitie: String
-    var beoordeling: Int          // 0 = nog niet beoordeeld, 1...5 sterren
+    var beoordeling: Int // 0 = nog niet beoordeeld, 1...5 sterren
     var toegevoegdOp: Date
 
     init(meal: Meal) {

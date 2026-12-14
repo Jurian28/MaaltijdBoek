@@ -3,7 +3,7 @@ import Observation
 
 @MainActor
 @Observable
-final class MealListViewModel {
+class MealListViewModel {
     var meals: [Meal] = []
     var zoekterm = "chicken"
     var isLoading = false

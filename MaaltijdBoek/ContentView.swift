@@ -1,24 +1,18 @@
-//
-//  ContentView.swift
-//  MaaltijdBoek
-//
-//  Created by Jurian Hesen on 14.12.2026.
-//
-
 import SwiftUI
+import SwiftData
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            MealListView()
+                .tabItem { Label("Gerechten", systemImage: "fork.knife") }
+            FavorietenView()
+                .tabItem { Label("Favorieten", systemImage: "heart.fill") }
         }
-        .padding()
     }
 }
 
 #Preview {
     ContentView()
+        .modelContainer(for: Favoriet.self, inMemory: true)
 }

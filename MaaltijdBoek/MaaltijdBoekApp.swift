@@ -1,11 +1,5 @@
-//
-//  MaaltijdBoekApp.swift
-//  MaaltijdBoek
-//
-//  Created by Jurian Hesen on 14.12.2026.
-//
-
 import SwiftUI
+import SwiftData
 
 @main
 struct MaaltijdBoekApp: App {
@@ -13,5 +7,6 @@ struct MaaltijdBoekApp: App {
         WindowGroup {
             ContentView()
         }
+        .modelContainer(for: Favoriet.self)
     }
 }
